@@ -75,21 +75,15 @@ Open the project folder and locate the two SQL files.
 ### Step 3 — Create the database and insert sample data
 Run this file first:
 
-`01_schema_and_sample_data.sql`
+`University_Course_Management_System`
 
 It creates the database, creates all five tables and inserts sample records.
 
 ### Step 4 — Execute the assignment queries
-After the first script finishes, run:
-
-`02_required_queries.sql`
-
 This file contains the CRUD examples and all 16 queries from the project brief.
 
 ### Step 5 — Check the results
 Execute the SELECT statements and view the output in the MySQL Workbench result grid.
-
-> **Tip:** Run the scripts in the given order. The second file expects the database and sample records created by the first file.
 
 ## 🧠 SQL Concepts Covered
 
@@ -127,12 +121,16 @@ Execute the SELECT statements and view the output in the MySQL Workbench result 
 ## 📁 Project Structure
 
 ```text
-University_Course_Management_System/
-│
-├── 01_schema_and_sample_data.sql
-├── 02_required_queries.sql
+├── University_Course_Management_System
 └── README.md
 ```
+
+## Project Links
+
+Click the links below to open the project video or source code.
+
+- ▶️ [![Watch Project Video](https://img.shields.io/badge/▶️_Watch_Project_Demo-blue?style=for-the-badge)](https://drive.google.com/file/d/12wYDmWXA-IaEQSniPXqjWL-UhmeKYkon/view?usp=sharing)
+- 💻 [![Open Source Code](https://img.shields.io/badge/💻_View_Source_Code-green?style=for-the-badge)](https://github.com/dh-2006/Data_Transformer/blob/main/Data_Transformer.sql)
 
 ## 📝 Assumptions & Notes
 
