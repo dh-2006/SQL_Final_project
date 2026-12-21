@@ -75,7 +75,7 @@ Open the project folder and locate the two SQL files.
 ### Step 3 — Create the database and insert sample data
 Run this file first:
 
-`University_Course_Management_System`
+`University_Course_Management_System.sql`
 
 It creates the database, creates all five tables and inserts sample records.
 
@@ -121,7 +121,7 @@ Execute the SELECT statements and view the output in the MySQL Workbench result 
 ## 📁 Project Structure
 
 ```text
-├── University_Course_Management_System
+├── University_Course_Management_System.sql
 └── README.md
 ```
 
