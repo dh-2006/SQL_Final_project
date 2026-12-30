@@ -129,7 +129,7 @@ Execute the SELECT statements and view the output in the MySQL Workbench result 
 
 Click the links below to open the project video or source code.
 
-- ▶️ [![Watch Project Video](https://img.shields.io/badge/▶️_Watch_Project_Demo-blue?style=for-the-badge)](https://drive.google.com/file/d/12wYDmWXA-IaEQSniPXqjWL-UhmeKYkon/view?usp=sharing)
+- ▶️ [![Watch Project Video](https://img.shields.io/badge/▶️_Watch_Project_Demo-blue?style=for-the-badge)](https://drive.google.com/file/d/1msaAW0FUz1TjEmxaWepta0U6W2ARGqiK/view?usp=sharing)
 - 💻 [![Open Source Code](https://img.shields.io/badge/💻_View_Source_Code-green?style=for-the-badge)](https://github.com/dh-2006/SQL_Final_project/blob/main/University_Course_Management_System.sql)
 
 ## 📝 Assumptions & Notes
